@@ -1,0 +1,356 @@
+{
+ "also_meta": "16 MORE STORIES · ALL SOURCED",
+ "also_title": "ALSO ON THURSDAY 3 DECEMBER",
+ "brief": [
+  {
+   "cat": "JOBS",
+   "source": "US LABOR",
+   "text": "US jobless claims 181,000, lowest since 1969"
+  },
+  {
+   "cat": "EU",
+   "source": "EU COUNCIL",
+   "text": "Ministers agree to curb Russian visas"
+  },
+  {
+   "cat": "GAZA",
+   "source": "ANADOLU",
+   "text": "Winter storm floods tent camps, 4,902 families"
+  },
+  {
+   "cat": "HAITI",
+   "source": "FRANCE 24",
+   "text": "Salvadoran troops move on gangs"
+  },
+  {
+   "cat": "BRAZIL",
+   "source": "WASH. POST",
+   "text": "Enacts sweeping security amendment"
+  },
+  {
+   "cat": "AUSTRALIA",
+   "source": "GEOSCI. AUST.",
+   "text": "M5.3 quake shakes Queensland coast"
+  },
+  {
+   "cat": "LANGUAGE",
+   "source": "OXFORD UP",
+   "text": "‘Slopaganda’ is Oxford's Word of the Year"
+  },
+  {
+   "cat": "US COURTS",
+   "source": "AP",
+   "text": "Supreme Court weighs AR-15 bans"
+  },
+  {
+   "cat": "MARKETS",
+   "source": "DOW JONES",
+   "text": "Dollar and yields climb; oil near $92"
+  },
+  {
+   "cat": "UKRAINE",
+   "source": "BBC",
+   "text": "Rubio: war could spread beyond borders"
+  },
+  {
+   "cat": "INDONESIA",
+   "source": "REUTERS",
+   "text": "At least 17 killed in unrest in Papua"
+  },
+  {
+   "cat": "EL SALVADOR",
+   "source": "AP",
+   "text": "Mass trial of 500+ Barrio 18 suspects"
+  },
+  {
+   "cat": "ARGENTINA",
+   "source": "INDEC",
+   "text": "Poverty rose to 43.4% in Q3"
+  },
+  {
+   "cat": "NETHERLANDS",
+   "source": "AP",
+   "text": "Ressa testifies at Duterte's ICC trial"
+  },
+  {
+   "cat": "SPAIN",
+   "source": "WIRES",
+   "text": "Police say Sánchez played role in obstructing probes"
+  },
+  {
+   "cat": "MOROCCO",
+   "source": "CAF",
+   "text": "Hakimi, Chawinga named African Players of the Year"
+  }
+ ],
+ "competition": "news-image-20261203",
+ "date": "Thursday 3 December 2026",
+ "excluded": "NOT 3 DECEMBER, LEFT OUT: Kyiv embassy blast (2 Dec) · Buffett dies (1 Dec) · House passed Epstein bill (1 Dec) · UK envoy residence hit (1 Dec) · Estonia border closure (1 Dec) · India lower-house vote (1 Dec)",
+ "featured": [
+  {
+   "badge": "CONFIRMED",
+   "body": "A daytime drone hit Obolon's Oasis mall; the German embassy and National Opera were damaged. 25 were killed across Kyiv.",
+   "chip": "4 KILLED",
+   "headline": "Russian drone strikes Kyiv shopping mall, killing four",
+   "kicker": "UKRAINE · WAR",
+   "n": 1,
+   "scene": "kyiv_mall",
+   "source": "The Guardian · Kyiv Independent",
+   "why": "Third straight day of daytime strikes on Kyiv, hitting a busy metro hub."
+  },
+  {
+   "badge": "CONFIRMED",
+   "body": "Kim's first state visit to China since 1982 ends; tea with Xi and a pledge of closer cooperation.",
+   "chip": "VISIT ENDS",
+   "headline": "Kim wraps up Beijing visit, takes train home",
+   "kicker": "CHINA · N. KOREA",
+   "n": 2,
+   "scene": "kim_train",
+   "source": "AP · KCNA · Yonhap",
+   "why": "The Beijing–Pyongyang axis strengthens ahead of the G20 in Miami."
+  },
+  {
+   "badge": "CONFIRMED",
+   "body": "Preliminary Copernicus data puts November 2.05°C above pre-industrial levels — a first for any month.",
+   "chip": "+2.05°C",
+   "headline": "November crosses 2°C heat mark for first time",
+   "kicker": "GLOBAL · CLIMATE",
+   "n": 3,
+   "scene": "heat_chart",
+   "source": "AFP · Copernicus · CNN",
+   "why": "One month, not the long-term Paris average — yet the margin keeps shrinking."
+  },
+  {
+   "badge": "REPORTED",
+   "body": "Boat carrying 395 from Bargny capsizes; 171 survive.",
+   "chip": "224 FEARED DEAD",
+   "headline": "224 feared dead off Mauritania",
+   "kicker": "AFRICA · MIGRATION",
+   "n": 4,
+   "scene": "boat",
+   "source": "Reuters · AP"
+  },
+  {
+   "badge": "CONFIRMED",
+   "body": "Rajya Sabha backs growing the lower house to 850 seats.",
+   "chip": "550 → 850",
+   "headline": "India's upper house backs 850-seat expansion",
+   "kicker": "INDIA · PARLIAMENT",
+   "n": 5,
+   "scene": "parliament",
+   "source": "Reuters · The Hindu"
+  },
+  {
+   "badge": "CONFIRMED",
+   "body": "3,915 missing formally classed dead; toll reaches 5,366.",
+   "chip": "3,915 DEAD",
+   "headline": "Nepal declares 3,915 missing dead",
+   "kicker": "NEPAL · DISASTER",
+   "n": 6,
+   "scene": "nepal_flood",
+   "source": "CNN · AP"
+  },
+  {
+   "badge": "CONFIRMED",
+   "body": "Epstein Files Transparency Act II heads to Trump.",
+   "chip": "UNANIMOUS",
+   "headline": "Senate passes Epstein files bill unanimously",
+   "kicker": "UNITED STATES · JUSTICE",
+   "n": 7,
+   "scene": "capitol",
+   "source": "CNN · WSJ"
+  },
+  {
+   "badge": "CONFIRMED",
+   "body": "Nvidia chief testifies in public after 12-hour closed grilling.",
+   "chip": "SENATE GRILL",
+   "headline": "Huang faces Senate over chips reaching China",
+   "kicker": "UNITED STATES · TECH",
+   "n": 8,
+   "scene": "chip",
+   "source": "Senate Banking Cmte"
+  },
+  {
+   "badge": "CONFIRMED",
+   "body": "Debris from an intercepted missile hits a tower; four hurt.",
+   "chip": "4 HURT",
+   "headline": "Houthi missile debris injures four in Riyadh",
+   "kicker": "SAUDI ARABIA · CONFLICT",
+   "n": 9,
+   "scene": "riyadh",
+   "source": "Al Jazeera"
+  },
+  {
+   "badge": "CONFIRMED",
+   "body": "Pope Leo XIV calls attacks on Taybeh churches ‘racist’.",
+   "chip": "TAYBEH",
+   "headline": "Pope condemns settler attacks on churches",
+   "kicker": "VATICAN · WEST BANK",
+   "n": 10,
+   "scene": "church",
+   "source": "Vatican · Reuters"
+  },
+  {
+   "badge": "OFFICIAL",
+   "body": "Passed ~3,200 km off Africa, tuning instruments for Jupiter.",
+   "chip": "20:14 UTC",
+   "headline": "Europa Clipper flies past Earth tonight",
+   "kicker": "SPACE · SCIENCE",
+   "n": 11,
+   "scene": "clipper",
+   "source": "NASA · Wash. Post"
+  },
+  {
+   "badge": "CONFIRMED",
+   "body": "WMO: El Niño is the strongest since 1950; it persists into 2027.",
+   "chip": "STRONGEST",
+   "headline": "UN agency: El Niño is the strongest on record",
+   "kicker": "WORLD · CLIMATE",
+   "n": 12,
+   "scene": "elnino",
+   "source": "WMO"
+  },
+  {
+   "badge": "CONFIRMED",
+   "body": "The former first lady's five-year term is upheld.",
+   "chip": "5 YEARS",
+   "headline": "Court upholds 5-year term for Kim Keon Hee",
+   "kicker": "SOUTH KOREA · JUSTICE",
+   "n": 13,
+   "scene": "court",
+   "source": "Wires"
+  }
+ ],
+ "footer": "All 29 stories occurred or broke on Thursday 3 December 2026 (any time zone). Illustrations are drawn editorial artwork.",
+ "headline_strip": "Kyiv shopping mall hit by Russian drone · November breaches 2°C warming mark · India backs 850-seat house · Europa Clipper flies past Earth",
+ "kicker": "THE WORLD IN ONE DAY",
+ "legend": "CONFIRMED 2+ outlets · OFFICIAL agency/data · REPORTED aid/local tally · CLAIM unverified · TODAY scheduled",
+ "map_caption": "Pins match stories 1–13. Pin 3 is global; pin 11 marks the Atlantic flyby.",
+ "masthead_meta": "29 SOURCED STORIES · 13 DRAWN SCENES · 16 IN BRIEF · ALL TIMES UTC",
+ "numbers": [
+  {
+   "caption": "killed in Kyiv shopping\nmall drone strike",
+   "pin": "1",
+   "value": "4"
+  },
+  {
+   "caption": "killed across\nUkraine, Wed",
+   "pin": "1",
+   "value": "25"
+  },
+  {
+   "caption": "feared dead\noff Mauritania",
+   "pin": "4",
+   "value": "224"
+  },
+  {
+   "caption": "November global heat\nabove pre-industrial",
+   "pin": "3",
+   "value": "+2.05°C"
+  },
+  {
+   "caption": "India lower-house seat\ncap backed by upper house",
+   "pin": "5",
+   "value": "550→850"
+  },
+  {
+   "caption": "Europa Clipper\npasses Earth",
+   "pin": "11",
+   "value": "20:14 UTC"
+  }
+ ],
+ "numbers_label": "THURSDAY\nIN NUMBERS",
+ "pins": [
+  {
+   "lat": 50.4,
+   "lon": 30.5,
+   "n": 1
+  },
+  {
+   "lat": 40.0,
+   "lon": 116.0,
+   "n": 2
+  },
+  {
+   "lat": 68.0,
+   "lon": -10.0,
+   "n": 3
+  },
+  {
+   "lat": 21.0,
+   "lon": -16.0,
+   "n": 4
+  },
+  {
+   "lat": 33.0,
+   "lon": 74.0,
+   "n": 5
+  },
+  {
+   "lat": 24.0,
+   "lon": 90.0,
+   "n": 6
+  },
+  {
+   "lat": 33.0,
+   "lon": -82.0,
+   "n": 7
+  },
+  {
+   "lat": 44.0,
+   "lon": -70.0,
+   "n": 8
+  },
+  {
+   "lat": 22.0,
+   "lon": 52.0,
+   "n": 9
+  },
+  {
+   "lat": 28.0,
+   "lon": 38.0,
+   "n": 10
+  },
+  {
+   "lat": 10.0,
+   "lon": -30.0,
+   "n": 11
+  },
+  {
+   "lat": 0.0,
+   "lon": -150.0,
+   "n": 12
+  },
+  {
+   "lat": 33.0,
+   "lon": 133.0,
+   "n": 13
+  }
+ ],
+ "timeline": [
+  [
+   "00:15",
+   "BBC: German embassy damaged; 25 killed"
+  ],
+  [
+   "00:22",
+   "AP: Xi and Kim laud deeper ties"
+  ],
+  [
+   "05:12",
+   "Drone fire by the German embassy"
+  ],
+  [
+   "07:33",
+   "Kim's Beijing visit wraps"
+  ],
+  [
+   "15:00",
+   "Senate hears Nvidia's Huang"
+  ],
+  [
+   "20:14",
+   "Europa Clipper closest approach"
+  ]
+ ]
+}
